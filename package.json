@@ -1,0 +1,28 @@
+{
+  "name": "spam-classifier-api",
+  "version": "1.0.0",
+  "description": "Email spam classifier API with TF-IDF + LogisticRegression",
+  "main": "spam_classifier_api.js",
+  "scripts": {
+    "start": "node spam_classifier_api.js",
+    "dev": "NODE_ENV=development node spam_classifier_api.js"
+  },
+  "keywords": [
+    "spam",
+    "classifier",
+    "machine-learning",
+    "tfidf",
+    "logistic-regression"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^4.22.1"
+  },
+  "engines": {
+    "node": ">=14.0.0",
+    "python": ">=3.7"
+  },
+  "type": "commonjs"
+}
